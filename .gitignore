@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.env.*
+*.sqlite3
+node_modules/
+dist/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
